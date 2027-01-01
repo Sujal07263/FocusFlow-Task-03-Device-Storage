@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "FocusFlow",
+    "slug": "focusflow-first-screen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.sujal.FocusFlow"
+    },
+    "ios": {
+      "bundleIdentifier": "com.sujal.FocusFlow"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7F8FC"
+        }
+      ]
+    ]
+  }
+}
